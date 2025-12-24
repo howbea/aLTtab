@@ -1,0 +1,8 @@
+{
+  "name": "aLT tAB",
+  "description": "Alt Tab",
+  "uuid": "alttab@local",
+  "shell-version": [
+    "49"
+  ]
+}
